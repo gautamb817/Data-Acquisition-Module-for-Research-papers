@@ -89,4 +89,4 @@ Generated data, PDFs, logs, environments, and secrets are intentionally excluded
 ## 📄 License
 
 Intended for **educational and research purposes**.  
-API usage must comply with Crossref and Unpaywall terms of service.
+API usage must comply with Crossref and Unpaywall terms of service
